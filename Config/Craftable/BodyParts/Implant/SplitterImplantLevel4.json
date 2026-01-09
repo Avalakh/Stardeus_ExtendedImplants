@@ -1,0 +1,15 @@
+{
+    "Type" : "Robotics2",
+    "ProductDefId" : "Obj/Parts/Implant/SplitterImplantLevel4",
+    "ProductionTimeHours" : 60,
+    "EnergyCost" : 125,
+    "IgnoreMarket" : false,
+    "Ingredients" : [
+        { "TypeId" : "TitaniumPlate", "StackSize" : 3 },
+        { "TypeId" : "Transistor", "StackSize" : 25 },
+        { "TypeId" : "OpticalFiber", "StackSize" : 6 },
+        { "TypeId" : "GoldWire", "StackSize" : 6 },
+        { "TypeId" : "Microchip", "StackSize" : 3 },
+        { "TypeId" : "Phasium", "StackSize" : 100 }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "Type" : "Robotics2",
+    "ProductDefId" : "Obj/Parts/Implant/ImmunomodulatorLevel1",
+    "ProductionTimeHours" : 24,
+    "EnergyCost" : 50,
+    "IgnoreMarket" : false,
+    "Ingredients" : [
+        { "TypeId" : "TitaniumPlate", "StackSize" : 1 },
+        { "TypeId" : "Transistor", "StackSize" : 10 },
+        { "TypeId" : "OpticalFiber", "StackSize" : 3 },
+        { "TypeId" : "GoldWire", "StackSize" : 3 }
+    ]
+}

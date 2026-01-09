@@ -1,0 +1,36 @@
+{
+    "SlotTypeId" : "Implant",
+    "Compatibility" : "Any",
+    "ResistanceBase" : 8.0,
+    "Tier" : 2,
+    "AddsStatModifiers" : [
+        {
+            "Component" : "ArmorEnergy",
+            "Properties" : [
+                { "Key" : "Value", "Float" : 2.0 },
+                { "Key" : "Type", "String" : "Adds" }
+            ]
+        },
+        {
+            "Component" : "ArmorBlunt",
+            "Properties" : [
+                { "Key" : "Value", "Float" : 2.0 },
+                { "Key" : "Type", "String" : "Adds" }
+            ]
+        },
+        {
+            "Component" : "ArmorPiercing",
+            "Properties" : [
+                { "Key" : "Value", "Float" : 2.0 },
+                { "Key" : "Type", "String" : "Adds" }
+            ]
+        },
+        {
+            "Component" : "ArmorSharp",
+            "Properties" : [
+                { "Key" : "Value", "Float" : 2.0 },
+                { "Key" : "Type", "String" : "Adds" }
+            ]
+        }
+    ]
+}

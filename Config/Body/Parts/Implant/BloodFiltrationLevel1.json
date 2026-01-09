@@ -1,0 +1,15 @@
+{
+    "SlotTypeId" : "Implant",
+    "Compatibility" : "Any",
+    "ResistanceBase" : 4.0,
+    "Tier" : 2,
+    "AddsStatModifiers" : [
+        {
+            "Component" : "BloodFilterRate",
+            "Properties" : [
+                { "Key" : "Value", "Float" : 0.033333 },
+                { "Key" : "Type", "String" : "Adds" }
+            ]
+        }
+    ]
+}

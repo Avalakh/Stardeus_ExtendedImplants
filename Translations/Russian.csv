@@ -1,0 +1,32 @@
+Key,Russian
+bodypart.Implant.SplitterImplant.Level1,Имплант-Сплиттер (ур. 1)
+bodypart.Implant.SplitterImplant.Level2,Имплант-Сплиттер (ур. 2)
+bodypart.Implant.SplitterImplant.Level3,Имплант-Сплиттер (ур. 3)
+bodypart.Implant.SplitterImplant.Level4,Имплант-Сплиттер (ур. 4)
+bodypart.Implant.HappinessChip,Чип счастья
+bodypart.Implant.HappinessChip.Level1,Чип счастья
+bodypart.Implant.HappinessChipLevel1,Чип счастья
+bodypart.Implant.BionicEnergyShield,Бионический энергощит
+bodypart.Implant.BionicEnergyShield.Level1,Бионический энергощит
+bodypart.Implant.BionicEnergyShieldLevel1,Бионический энергощит
+bodypart.Implant.BloodFiltration,Фильтрация крови
+bodypart.Implant.BloodFiltration.Level1,Фильтрация крови
+bodypart.Implant.BloodFiltrationLevel1,Фильтрация крови
+bodypart.Implant.Regenerator,Регенератор
+bodypart.Implant.Regenerator.Level1,Регенератор
+bodypart.Implant.RegeneratorLevel1,Регенератор
+bodypart.Implant.Immunomodulator,Имуномодулятор
+bodypart.Implant.Immunomodulator.Level1,Имуномодулятор
+bodypart.Implant.ImmunomodulatorLevel1,Имуномодулятор
+implant.happiness.chip,Чип счастья
+implant.happiness.chip.endorphin,Выброс эндорфинов (Чип счастья)
+implant.splitter.title,Слоты импланта сплиттера
+implant.splitter.info,Информация об импланте сплиттера
+implant.splitter.slots,Установлено: {0} / {1}
+implant.splitter.empty,Пусто
+implant.splitter.add,Добавить
+implant.splitter.remove,Удалить
+implant.splitter.manage,Управление
+implant.splitter.open,Открыть слоты
+implant.splitter.add.placeholder,Выберите имплант для добавления в этот слот
+

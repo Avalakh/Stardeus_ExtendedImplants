@@ -1,0 +1,9 @@
+{
+    "Id" : "ExtendedImplants",
+    "SteamWorkshop" : false,
+    "Name" : "Extended Implants",
+    "Description" : "Adds new implants: Splitter Implant (allows 10 additional implant slots), Happiness Chip (+30 mood, -10% mental activity), and Bionic Energy Shield (+50% damage protection)",
+    "ModVersion" : "1.0.1",
+    "GameVersion" : "0.14.00"
+}
+

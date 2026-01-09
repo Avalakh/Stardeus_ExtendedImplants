@@ -1,0 +1,22 @@
+{
+    "ImplantId" : "SplitterImplant",
+    "LevelMultiplier" : 1.0,
+    "Levels" : [
+        {
+            "Level" : 1,
+            "MaxSlots" : 1
+        },
+        {
+            "Level" : 2,
+            "MaxSlots" : 2
+        },
+        {
+            "Level" : 3,
+            "MaxSlots" : 3
+        },
+        {
+            "Level" : 4,
+            "MaxSlots" : 4
+        }
+    ]
+}

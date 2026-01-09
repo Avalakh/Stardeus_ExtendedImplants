@@ -1,0 +1,14 @@
+{
+    "Type" : "Robotics2",
+    "ProductDefId" : "Obj/Parts/Implant/BionicEnergyShieldLevel1",
+    "ProductionTimeHours" : 48,
+    "EnergyCost" : 100,
+    "IgnoreMarket" : false,
+    "Ingredients" : [
+        { "TypeId" : "TitaniumPlate", "StackSize" : 3 },
+        { "TypeId" : "Transistor", "StackSize" : 15 },
+        { "TypeId" : "OpticalFiber", "StackSize" : 5 },
+        { "TypeId" : "GoldWire", "StackSize" : 5 },
+        { "TypeId" : "Microchip", "StackSize" : 1 }
+    ]
+}

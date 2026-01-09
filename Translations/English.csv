@@ -1,0 +1,32 @@
+Key,English
+bodypart.Implant.SplitterImplant.Level1,Splitter Implant (Level 1)
+bodypart.Implant.SplitterImplant.Level2,Splitter Implant (Level 2)
+bodypart.Implant.SplitterImplant.Level3,Splitter Implant (Level 3)
+bodypart.Implant.SplitterImplant.Level4,Splitter Implant (Level 4)
+bodypart.Implant.HappinessChip,Happiness Chip
+bodypart.Implant.HappinessChip.Level1,Happiness Chip
+bodypart.Implant.HappinessChipLevel1,Happiness Chip
+bodypart.Implant.BionicEnergyShield,Bionic Energy Shield
+bodypart.Implant.BionicEnergyShield.Level1,Bionic Energy Shield
+bodypart.Implant.BionicEnergyShieldLevel1,Bionic Energy Shield
+bodypart.Implant.BloodFiltration,Blood Filtration
+bodypart.Implant.BloodFiltration.Level1,Blood Filtration
+bodypart.Implant.BloodFiltrationLevel1,Blood Filtration
+bodypart.Implant.Regenerator,Regenerator
+bodypart.Implant.Regenerator.Level1,Regenerator
+bodypart.Implant.RegeneratorLevel1,Regenerator
+bodypart.Implant.Immunomodulator,Immunomodulator
+bodypart.Implant.Immunomodulator.Level1,Immunomodulator
+bodypart.Implant.ImmunomodulatorLevel1,Immunomodulator
+implant.happiness.chip,Happiness Chip
+implant.happiness.chip.endorphin,Endorphin Release (Happiness Chip)
+implant.splitter.title,Splitter Implant Slots
+implant.splitter.info,Splitter Implant Information
+implant.splitter.slots,Installed: {0} / {1}
+implant.splitter.empty,Empty
+implant.splitter.add,Add Implant
+implant.splitter.remove,Remove
+implant.splitter.manage,Manage
+implant.splitter.open,Open Slots
+implant.splitter.add.placeholder,Select an implant to add to this slot
+
